@@ -1,0 +1,15 @@
+{
+  "name": "elektropasek",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Elektro Pasek — Petr Pasek | Projektování FVE (100+ kW), BESS, silnoproud a elektroinstalace",
+  "scripts": {
+    "dev": "vite --port 5174",
+    "build": "vite build",
+    "preview": "vite preview --port 4174"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}
