@@ -72,7 +72,7 @@ document.querySelectorAll('.copy-btn').forEach((btn) => {
 });
 
 // 4. Výběr tématu poptávky + odeslání formuláře přes mailto
-let selectedTopic = 'Projekt FVE (100+ kW)';
+let selectedTopic = 'Projekt FVE (do 100 kW)';
 
 document.querySelectorAll('.topic-chip').forEach((chip) => {
   chip.addEventListener('click', () => {
