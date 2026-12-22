@@ -62,6 +62,7 @@
       <nav class="main-nav" aria-label="Hlavní navigace">
         <a href="#odbornost">Odbornost</a>
         <a href="#postup">Jak pracuji</a>
+        <a href="#realizace">Realizace</a>
         <a href="#o-mne">O mně</a>
         <a href="#kontakt">Kontakt</a>
       </nav>
@@ -100,8 +101,9 @@
       <div class="container mobile-nav-inner">
         <a href="#odbornost" class="mobile-link">01 / Odbornost</a>
         <a href="#postup" class="mobile-link">02 / Jak pracuji</a>
-        <a href="#o-mne" class="mobile-link">03 / O mně &amp; údaje</a>
-        <a href="#kontakt" class="mobile-link">04 / Kontakt</a>
+        <a href="#realizace" class="mobile-link">03 / Realizace</a>
+        <a href="#o-mne" class="mobile-link">04 / O mně &amp; údaje</a>
+        <a href="#kontakt" class="mobile-link">05 / Kontakt</a>
         <a href="tel:+420739207756" class="mobile-phone">Zavolat +420 739 207 756</a>
       </div>
     </div>
@@ -398,11 +400,92 @@
       </div>
     </section>
 
-    <!-- 03 / O MNĚ & FAKTICKÉ ÚDAJE -->
-    <section class="section" id="o-mne">
+    <!-- 03 / REALIZACE -->
+    <section class="section" id="realizace">
       <div class="container">
         <div class="section-head">
-          <span class="section-index">03 / O MNĚ</span>
+          <span class="section-index">03 / REALIZACE</span>
+          <div class="section-head-grid">
+            <h2>Ukázky hotových projektů.</h2>
+            <p class="section-intro">
+              Od velkých průmyslových hal přes veřejné objekty s&nbsp;oddálenou ochranou před
+              bleskem až po pozemní fotovoltaické systémy.
+            </p>
+          </div>
+        </div>
+
+        <div class="gallery-grid">
+          <figure
+            class="gallery-card gallery-card-wide"
+            data-lightbox="./img/fve-hala.jpg"
+            data-caption="Průmyslová / logistická hala — velkoplošná střešní FVE"
+            tabindex="0"
+            role="button"
+            aria-label="Zvětšit fotografii: Průmyslová hala — velkoplošná střešní FVE"
+          >
+            <div class="gallery-media">
+              <img
+                src="./img/fve-hala.jpg"
+                alt="Velkoplošná střešní fotovoltaická elektrárna na průmyslové hale"
+                loading="lazy"
+              />
+            </div>
+            <figcaption class="gallery-meta">
+              <span class="mono gallery-tag">01 // PRŮMYSLOVÁ HALA</span>
+              <span class="gallery-title">Velkoplošná střešní FVE — plochá střecha</span>
+            </figcaption>
+          </figure>
+
+          <figure
+            class="gallery-card"
+            data-lightbox="./img/fve-strecha-lps.jpg"
+            data-caption="Střešní FVE — integrace s oddáleným hromosvodem (LPS)"
+            tabindex="0"
+            role="button"
+            aria-label="Zvětšit fotografii: Střešní FVE s oddáleným hromosvodem"
+          >
+            <div class="gallery-media">
+              <img
+                src="./img/fve-strecha-lps.jpg"
+                alt="Střešní fotovoltaická elektrárna na veřejné budově s oddáleným hromosvodem"
+                loading="lazy"
+              />
+            </div>
+            <figcaption class="gallery-meta">
+              <span class="mono gallery-tag">02 // KOMERČNÍ &amp; VEŘEJNÝ OBJEKT</span>
+              <span class="gallery-title">Střešní FVE s&nbsp;oddáleným hromosvodem (LPS)</span>
+            </figcaption>
+          </figure>
+
+          <figure
+            class="gallery-card"
+            data-lightbox="./img/fve-pozemni.jpg"
+            data-caption="Pozemní FVE — konstrukce východ–západ na zpevněné ploše"
+            tabindex="0"
+            role="button"
+            aria-label="Zvětšit fotografii: Pozemní FVE konstrukce východ-západ"
+          >
+            <div class="gallery-media">
+              <img
+                src="./img/fve-pozemni.jpg"
+                alt="Pozemní fotovoltaická elektrárna na konstrukci východ-západ"
+                loading="lazy"
+              />
+            </div>
+            <figcaption class="gallery-meta">
+              <span class="mono gallery-tag">03 // POZEMNÍ INSTALACE</span>
+              <span class="gallery-title">Pozemní FVE — konstrukce východ–západ</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / O MNĚ & FAKTICKÉ ÚDAJE -->
+    <section class="section section-alt" id="o-mne">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-index">04 / O MNĚ</span>
           <div class="section-head-grid">
             <h2>Jednáte přímo s&nbsp;člověkem,<br />který za práci ručí jménem.</h2>
           </div>
@@ -461,11 +544,11 @@
       </div>
     </section>
 
-    <!-- 04 / KONTAKT -->
-    <section class="section section-alt" id="kontakt">
+    <!-- 05 / KONTAKT -->
+    <section class="section" id="kontakt">
       <div class="container">
         <div class="section-head">
-          <span class="section-index">04 / KONTAKT</span>
+          <span class="section-index">05 / KONTAKT</span>
           <div class="section-head-grid">
             <h2>Máte projekt nebo stavbu?<br />Ozvěte se napřímo.</h2>
             <p class="section-intro">
@@ -609,6 +692,17 @@
       </div>
     </div>
   </footer>
+
+  <!-- LIGHTBOX PRO FOTKY REALIZACÍ -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Náhled fotografie">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Zavřít náhled">
+      ✕
+    </button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCaption" class="mono"></figcaption>
+    </figure>
+  </div>
 
   <script type="module" src="/src/main.js"></script>
 </body>

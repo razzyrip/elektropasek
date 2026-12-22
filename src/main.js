@@ -116,3 +116,49 @@ contactForm?.addEventListener('submit', (e) => {
       'Připravený e-mail byl otevřen ve vašem poštovním klientu. Případně zavolejte přímo na +420 739 207 756.';
   }
 });
+
+// 5. Minimalistický Lightbox pro fotky realizací
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightboxImg');
+const lightboxCaption = document.getElementById('lightboxCaption');
+const lightboxClose = document.getElementById('lightboxClose');
+
+function openLightbox(src, caption) {
+  if (!lightbox || !lightboxImg || !lightboxCaption) return;
+  lightboxImg.src = src;
+  lightboxImg.alt = caption;
+  lightboxCaption.textContent = caption;
+  lightbox.hidden = false;
+  document.body.style.overflow = 'hidden';
+}
+
+function closeLightbox() {
+  if (!lightbox) return;
+  lightbox.hidden = true;
+  document.body.style.overflow = '';
+}
+
+document.querySelectorAll('[data-lightbox]').forEach((card) => {
+  const trigger = () => {
+    const src = card.getAttribute('data-lightbox');
+    const caption = card.getAttribute('data-caption') || '';
+    if (src) openLightbox(src, caption);
+  };
+  card.addEventListener('click', trigger);
+  card.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      trigger();
+    }
+  });
+});
+
+lightboxClose?.addEventListener('click', closeLightbox);
+lightbox?.addEventListener('click', (e) => {
+  if (e.target === lightbox) closeLightbox();
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && lightbox && !lightbox.hidden) {
+    closeLightbox();
+  }
+});
